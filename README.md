@@ -1,4 +1,11 @@
 # 🍴 Management_restaurants
+
+![Java](https://img.shields.io/badge/Java-8-ED8B00?logo=openjdk&logoColor=white)
+![Swing](https://img.shields.io/badge/Java-Swing-007396?logo=java&logoColor=white)
+![AWT](https://img.shields.io/badge/Java-AWT-007396?logo=java&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-IDE-1B6AC6)
+![Ant](https://img.shields.io/badge/Apache-Ant-A81C7D?logo=apache-ant&logoColor=white)
+
 ## 🖥️ โปรแกรมจัดการร้านอาหาร ด้วยโปรแกรม Netbeans
     ปี 3 ตอนกำลังศึกษา ได้ทำ Project โปรแกรมจัดการร้านอาหาร ด้วยโปรแกรม Netbeans 
     โปรเจคนี้เป็นโปรแกรมจัดการร้านอาหารแบบเดสก์ท็อป พัฒนาด้วยภาษา Java 
